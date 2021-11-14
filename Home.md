@@ -17,5 +17,5 @@
 >  ![](https://user-images.githubusercontent.com/74779311/141683513-46a10f96-9147-4ed2-b4d3-6c56c597271d.png)<br>
 > 1. You can test game and watch explanation of the game by clicking explain button<br>
 >  ![](https://user-images.githubusercontent.com/74779311/141683519-870c66f3-e1a2-4bcd-84fd-3cf15333c6f0.png)<br>
-
-
+> 1. Your fish and enemy fish animate. <br>
+>  ![](https://user-images.githubusercontent.com/74779311/141686567-192111e4-bafc-4f71-932a-f490a10003de.gif)<br>
